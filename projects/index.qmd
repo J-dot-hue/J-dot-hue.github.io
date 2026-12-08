@@ -1,0 +1,11 @@
+---
+title: "Projects"
+listing:
+  contents: "*/index.qmd"
+  sort: "date desc"
+  type: grid
+  fields: [title, description, categories]
+  categories: true
+---
+
+Each project page collects the papers, talks, and datasets that belong to it.

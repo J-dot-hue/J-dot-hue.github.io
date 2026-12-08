@@ -1,0 +1,7 @@
+/.quarto/
+/_site/
+/_private/
+*.pdf
+!files/*.pdf
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+---
+title: "Code: Optimizing Pulsed Laser Deposition of LaVO3 by Active Learning"
+date: 2026-03-05
+description: "Colab notebooks and data for Gaussian process Bayesian optimization of PLD growth · GitHub"
+categories: [code, active learning, Bayesian optimization, LaVO3]
+item-type: code
+project: pld-active-learning
+repository: "GitHub"
+url: "https://github.com/J-dot-hue/Optimizing-Pulsed-Laser-Deposition-of-LaVO3-by-Active-Learning"
+clearance: "Public GitHub repository cited in the published paper (DOI 10.1002/adfm.78266)."
+---
+
+[Repository on GitHub](https://github.com/J-dot-hue/Optimizing-Pulsed-Laser-Deposition-of-LaVO3-by-Active-Learning){.btn .btn-primary}
+
+Code for the paper [Active Learning For Tractable and Reproducible Pulsed Laser Deposition](../publications/2026-active-learning-pld/index.qmd).

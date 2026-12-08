@@ -1,0 +1,14 @@
+---
+title: "Active Learning for Tractable and Reproducible Pulsed Laser Deposition"
+date: 2026-03-01
+description: "Invited talk · BES Materials Science and Engineering Seminar Series, Oak Ridge National Laboratory"
+categories: [invited, seminar, active learning, pulsed laser deposition]
+item-type: talk
+talk-type: invited
+event: "BES MSE Seminar Series, ORNL"
+project: pld-active-learning
+slides: ""
+clearance: "Listing only (title matches the published paper). Internal seminar, so no slides or recording posted."
+---
+
+Related paper: [Active Learning For Tractable and Reproducible Pulsed Laser Deposition](../publications/2026-active-learning-pld/index.qmd)

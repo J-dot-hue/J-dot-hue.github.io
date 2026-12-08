@@ -1,0 +1,12 @@
+---
+title: "Publications"
+listing:
+  contents: "*/index.qmd"
+  sort: "date desc"
+  type: default
+  fields: [date, title, author, description, categories]
+  date-format: "YYYY"
+  categories: true
+  sort-ui: true
+  filter-ui: true
+---

@@ -1,0 +1,41 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Jackson S. Bentley"
+  description: "Experimental materials physics and machine learning for thin-film synthesis."
+  site-url: "https://j-dot-hue.github.io"
+  repo-url: "https://github.com/J-dot-hue/J-dot-hue.github.io"
+  search: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: projects/index.qmd
+        text: Projects
+      - href: publications/index.qmd
+        text: Publications
+      - href: talks/index.qmd
+        text: Talks
+      - href: data/index.qmd
+        text: Data & Code
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: github
+        href: "https://github.com/J-dot-hue"
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 Jackson S. Bentley"
+    center: "Personal site. Views are my own and do not represent Vanderbilt University, Oak Ridge National Laboratory, or the U.S. Department of Energy."
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true
+    link-external-newwindow: true

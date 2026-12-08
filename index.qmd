@@ -1,0 +1,36 @@
+---
+title: "Jackson S. Bentley"
+subtitle: "Ph.D. Candidate in Physics, Vanderbilt University"
+about:
+  template: trestles
+  # image: files/headshot.jpg   # add a headshot here if you want one
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/J-dot-hue
+    - icon: envelope
+      text: Email
+      href: mailto:jackson.s.bentley@vanderbilt.edu
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=uIqjHdsAAAAJ&hl=en
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0000-0002-5076-2383
+---
+
+I am an experimental physicist working at the intersection of thin-film synthesis and machine learning. My research uses active learning and Bayesian optimization to make pulsed laser deposition (PLD) of complex oxides faster, more reproducible, and more physically interpretable.
+
+I am a Ph.D. candidate at Vanderbilt University, advised by Professor Richard Haglund, and I carry out my research at Oak Ridge National Laboratory as a DOE Office of Science Graduate Student Research (SCGSR) awardee and Graduate Research at ORNL fellow. I expect to complete my Ph.D. in Spring 2027.
+
+## Research interests
+
+- Machine-learning-guided synthesis and autonomous experimentation
+- Pulsed laser deposition of correlated and high-entropy oxides
+- Thin-film structural and optical characterization
+
+## Education
+
+**Vanderbilt University**, Ph.D. Physics, expected 2027 (M.S. Physics, 2023)
+
+**University of Pennsylvania**, B.A. Physics, cum laude, 2020

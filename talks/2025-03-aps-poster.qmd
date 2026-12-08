@@ -1,0 +1,12 @@
+---
+title: "High Entropy Perovskite Oxides Grown by Pulsed Laser Deposition"
+date: 2025-03-15
+description: "Poster · APS Global Physics Summit"
+categories: [poster, APS, high-entropy oxides, pulsed laser deposition]
+item-type: talk
+talk-type: poster
+event: "APS Global Physics Summit 2025"
+project: high-entropy-perovskites
+slides: ""
+clearance: "Title and abstract public in the APS meeting program. Poster file not posted."
+---

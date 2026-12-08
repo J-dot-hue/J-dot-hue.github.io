@@ -1,0 +1,15 @@
+---
+title: "Dataset: Active Learning for Tractable and Reproducible Pulsed Laser Deposition"
+date: 2026-03-05
+description: "LaVO3 growth and characterization data · OLCF Constellation · DOI 10.13139/ORNLNCCS/3727563"
+categories: [dataset, LaVO3, pulsed laser deposition]
+item-type: dataset
+project: pld-active-learning
+repository: "OLCF Constellation"
+doi: "10.13139/ORNLNCCS/3727563"
+clearance: "Publicly released by ORNL in Constellation; cited in the Data Availability Statement of DOI 10.1002/adfm.78266."
+---
+
+[Dataset (DOI)](https://doi.org/10.13139/ORNLNCCS/3727563){.btn .btn-primary}
+
+Data supporting the paper [Active Learning For Tractable and Reproducible Pulsed Laser Deposition](../publications/2026-active-learning-pld/index.qmd).

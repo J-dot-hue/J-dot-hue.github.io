@@ -1,0 +1,12 @@
+---
+title: "Active Learning-Driven Optimization of Pulsed Laser Deposition for Ba(Zr0.2Hf0.2Ti0.2Sn0.2Nb0.2)O3"
+date: 2026-04-01
+description: "Oral · Materials Research Society Spring Meeting"
+categories: [oral, MRS, high-entropy oxides, active learning]
+item-type: talk
+talk-type: oral
+event: "MRS Spring Meeting 2026"
+project: high-entropy-perovskites
+slides: ""
+clearance: "Title and abstract public in the MRS meeting program. Slides not posted."
+---

@@ -1,0 +1,12 @@
+---
+# Copy to data/YYYY-short-name.qmd
+title: ""
+date: YYYY-MM-DD
+description: "Repository · DOI"
+categories: [dataset]
+item-type: dataset
+project: ""
+repository: ""       # Constellation | Zenodo | OSTI | Figshare | GitHub
+doi: ""
+clearance: ""        # REQUIRED
+---

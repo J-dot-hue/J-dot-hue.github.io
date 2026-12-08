@@ -1,0 +1,14 @@
+---
+title: "Active Learning for Tractable and Reproducible Pulsed Laser Deposition"
+date: 2026-06-15
+description: "Poster · Accelerating Quantum Materials Discovery Workshop, Colorado School of Mines"
+categories: [poster, workshop, active learning, pulsed laser deposition]
+item-type: talk
+talk-type: poster
+event: "Accelerating Quantum Materials Discovery Workshop 2026"
+project: pld-active-learning
+slides: ""
+clearance: "Listing only (title matches the published paper). Poster file not posted."
+---
+
+Related paper: [Active Learning For Tractable and Reproducible Pulsed Laser Deposition](../publications/2026-active-learning-pld/index.qmd)

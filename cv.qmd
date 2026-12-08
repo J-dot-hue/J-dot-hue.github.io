@@ -1,0 +1,32 @@
+---
+title: "Curriculum Vitae"
+toc: false
+---
+
+<!-- TODO(J): add a public version of your CV as files/Bentley_CV.pdf (without phone number), then uncomment the line below. -->
+<!-- [Download CV (PDF)](files/Bentley_CV.pdf){.btn .btn-primary} -->
+
+A full CV is available on request. The highlights are below, and the [Publications](publications/index.qmd), [Talks](talks/index.qmd) and [Data & Code](data/index.qmd) pages hold the complete lists.
+
+## Research experience
+
+**ORISE Graduate Student Researcher (GRO)**, Functional Hybrid Nanomaterials Group, Center for Nanophase Materials Sciences, ORNL (2025 to present)
+
+**ORISE Graduate Student Researcher (DOE SCGSR)**, Quantum Heterostructures Group, Materials Science and Technology Division, ORNL (2024 to 2025)
+
+**Graduate Research Assistant**, Applied Optical Physics Group, Vanderbilt University (2021 to 2024)
+
+## Selected awards
+
+- Special Team Accomplishment, CNMS Awards (2026)
+- Graduate Research at ORNL Fellowship (2025)
+- DOE Office of Science Graduate Student Research (SCGSR) Award (2023)
+- CNMS User Proposal Awards (2023, 2026)
+
+## Service
+
+- Peer reviewer, *Science Advances* (2025)
+
+## Affiliations
+
+Materials Research Society · Optica · American Physical Society

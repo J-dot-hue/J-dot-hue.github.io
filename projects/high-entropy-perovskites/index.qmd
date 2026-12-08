@@ -1,0 +1,28 @@
+---
+title: "High-entropy perovskite oxide thin films"
+date: 2026-04-01
+description: "Pulsed laser deposition of high-entropy perovskite oxides such as Ba(Zr0.2Hf0.2Ti0.2Sn0.2Nb0.2)O3."
+categories: [high-entropy oxides, pulsed laser deposition, active learning]
+item-type: project
+project-id: high-entropy-perovskites
+status: in-progress
+clearance: "Limited to titles already public in APS 2025 and MRS 2026 programs. No unpublished data or figures."
+listing:
+  - id: hep-talks
+    contents: "../../talks/*.qmd"
+    include:
+      project: high-entropy-perovskites
+    type: table
+    fields: [date, title, description]
+    date-format: "MMM YYYY"
+---
+
+## Overview
+
+<!-- TODO(J): keep this to what is already in your public conference abstracts until the work is published. -->
+This ongoing project applies pulsed laser deposition, with active-learning-guided optimization, to high-entropy perovskite oxide thin films. Results will be added here once they are published.
+
+## Talks & posters
+
+::: {#hep-talks}
+:::

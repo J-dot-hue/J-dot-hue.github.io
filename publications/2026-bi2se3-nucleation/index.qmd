@@ -1,0 +1,20 @@
+---
+title: "Nucleation and Antiphase Twin Control in Bi2Se3 via Step-Terminated Al2O3 Substrates"
+author: "A. R. Mazza, J. Shi, G. A. Vazquez-Lizardi, S. Kim, J. Bentley, A. H. Chen, K. Kisslinger, D. Mallick, Q. Lu, T. Z. Ward, V. Starchenko, N. Cucciniello, R. G. Moore, G. Eres, Y. Cao, D. Mukherjee, L. Collins, C. Nelson, D. Reifsnyder Hickey, F. Xue, M. Brahlek"
+date: 2026-01-01
+description: "*Advanced Functional Materials* 36 (22), e13054 (2026). Co-author."
+categories: [topological insulators, Bi2Se3, thin films, co-author]
+item-type: publication
+project: ""
+doi: "10.1002/adfm.202513054"
+clearance: "Published, peer reviewed (Adv. Funct. Mater., DOI 10.1002/adfm.202513054)"
+---
+
+**Journal:** *Advanced Functional Materials* 36, no. 22 (2026): e13054
+
+[Paper (DOI)](https://doi.org/10.1002/adfm.202513054){.btn .btn-primary}
+
+## Summary
+
+<!-- TODO(J): add a 2 to 3 sentence summary in your own words and a line on your contribution. -->
+This work shows how step-terminated Al~2~O~3~ substrates control nucleation and suppress antiphase twin domains in Bi~2~Se~3~ thin films.

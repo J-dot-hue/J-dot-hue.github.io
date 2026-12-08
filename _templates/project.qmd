@@ -1,0 +1,25 @@
+---
+# Copy to projects/short-name/index.qmd
+title: ""
+date: YYYY-MM-DD
+description: ""
+categories: []
+item-type: project
+project-id: ""
+status: in-progress   # in-progress | published | archived
+clearance: ""         # REQUIRED
+listing:
+  - id: proj-pubs
+    contents: "../../publications/*/index.qmd"
+    include:
+      project: REPLACE-WITH-PROJECT-ID
+    type: table
+    fields: [date, title, description]
+---
+
+## Overview
+
+## Papers
+
+::: {#proj-pubs}
+:::

@@ -1,0 +1,11 @@
+---
+title: "Talks & Posters"
+listing:
+  contents: "*.qmd"
+  sort: "date desc"
+  type: table
+  fields: [date, title, description, categories]
+  date-format: "MMM YYYY"
+  categories: true
+  filter-ui: true
+---

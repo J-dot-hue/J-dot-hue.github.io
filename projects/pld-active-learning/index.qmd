@@ -1,0 +1,55 @@
+---
+title: "Active learning for pulsed laser deposition"
+date: 2026-09-01
+description: "Gaussian process Bayesian optimization to find reproducible growth windows for correlated-oxide thin films."
+categories: [active learning, Bayesian optimization, pulsed laser deposition, LaVO3]
+item-type: project
+project-id: pld-active-learning
+status: published
+clearance: "Content limited to the published paper (DOI 10.1002/adfm.78266) and its public dataset."
+listing:
+  - id: proj-pubs
+    contents: "../../publications/*/index.qmd"
+    include:
+      project: pld-active-learning
+    type: table
+    fields: [date, title, description]
+    date-format: "YYYY"
+  - id: proj-talks
+    contents: "../../talks/*.qmd"
+    include:
+      project: pld-active-learning
+    type: table
+    fields: [date, title, description]
+    date-format: "MMM YYYY"
+  - id: proj-data
+    contents: "../../data/*.qmd"
+    include:
+      project: pld-active-learning
+    type: table
+    fields: [date, title, description]
+    date-format: "YYYY"
+---
+
+## Overview
+
+Pulsed laser deposition of complex oxides depends on many coupled growth parameters, and finding conditions that give phase-pure, smooth, stoichiometric films usually takes many trial growths. This project treats growth optimization as an active-learning problem. After each film is grown and characterized by X-ray diffraction, atomic force microscopy, and optical spectroscopy, a Gaussian process surrogate model scores it and proposes the next growth conditions.
+
+Applied to LaVO~3~, the loop mapped the growth space in 29 samples and identified a stable growth region giving films comparable in quality to those grown by hybrid molecular beam epitaxy.
+
+**Methods:** pulsed laser deposition · XRD · AFM · spectrophotometry · Gaussian process Bayesian optimization (Python)
+
+## Papers
+
+::: {#proj-pubs}
+:::
+
+## Talks
+
+::: {#proj-talks}
+:::
+
+## Data
+
+::: {#proj-data}
+:::

@@ -1,0 +1,14 @@
+---
+title: "Active Learning for Tractable and Reproducible Pulsed Laser Deposition"
+date: 2026-03-15
+description: "Oral · APS Global Physics Summit"
+categories: [oral, APS, active learning, pulsed laser deposition]
+item-type: talk
+talk-type: oral
+event: "APS Global Physics Summit 2026"
+project: pld-active-learning
+slides: ""
+clearance: "Title and abstract public in the APS meeting program. Work now published (DOI 10.1002/adfm.78266)."
+---
+
+Related paper: [Active Learning For Tractable and Reproducible Pulsed Laser Deposition](../publications/2026-active-learning-pld/index.qmd)

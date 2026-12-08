@@ -1,0 +1,13 @@
+---
+# Copy to talks/YYYY-MM-event-short.qmd
+title: ""
+date: YYYY-MM-DD
+description: "Oral · Event name"
+categories: []
+item-type: talk
+talk-type: oral       # oral | invited | poster | seminar
+event: ""
+project: ""
+slides: ""            # link only after slides are cleared for public release
+clearance: ""         # REQUIRED
+---

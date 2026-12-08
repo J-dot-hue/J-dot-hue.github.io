@@ -1,0 +1,20 @@
+---
+# Copy to publications/YYYY-short-name/index.qmd
+title: ""
+author: ""
+date: YYYY-MM-DD
+description: "*Journal* vol (issue), page (year)."
+categories: []
+item-type: publication
+project: ""            # project-id this belongs to (links it on the project page)
+doi: ""
+dataset-doi: ""
+code-url: ""
+clearance: ""          # REQUIRED: e.g. "Published, DOI ..." or "ORNL release no. ..."
+---
+
+[Paper (DOI)](https://doi.org/){.btn .btn-primary}
+
+## Summary
+
+## My contribution

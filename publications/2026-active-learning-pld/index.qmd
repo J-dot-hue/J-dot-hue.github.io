@@ -1,0 +1,29 @@
+---
+title: "Active Learning For Tractable and Reproducible Pulsed Laser Deposition"
+author: "J. S. Bentley, C. Rouleau, I. N. Ivanov, T. Z. Ward, J. Yan, A. Dolisca, R. G. Moore, G. Eres, R. F. Haglund, S. B. Harris, M. Brahlek"
+date: 2026-09-01
+description: "*Advanced Functional Materials* 36 (90), e78266 (2026). First author."
+categories: [active learning, Bayesian optimization, pulsed laser deposition, LaVO3, first author]
+# --- organization metadata ---
+item-type: publication
+project: pld-active-learning
+doi: "10.1002/adfm.78266"
+dataset-doi: "10.13139/ORNLNCCS/3727563"
+arxiv: "2603.05699"
+code-url: "https://github.com/J-dot-hue/Optimizing-Pulsed-Laser-Deposition-of-LaVO3-by-Active-Learning"
+clearance: "Published, peer reviewed (Adv. Funct. Mater., DOI 10.1002/adfm.78266)"
+---
+
+**Journal:** *Advanced Functional Materials* 36, no. 90 (2026): e78266
+
+[Paper (DOI)](https://doi.org/10.1002/adfm.78266){.btn .btn-primary} [Dataset (DOI)](https://doi.org/10.13139/ORNLNCCS/3727563){.btn .btn-outline-primary} [arXiv preprint](https://arxiv.org/abs/2603.05699){.btn .btn-outline-primary} [Code (GitHub)](https://github.com/J-dot-hue/Optimizing-Pulsed-Laser-Deposition-of-LaVO3-by-Active-Learning){.btn .btn-outline-primary} [Project page](../../projects/pld-active-learning/index.qmd){.btn .btn-outline-secondary}
+
+## Summary
+
+Growing high-quality films of complex oxides such as LaVO~3~ by pulsed laser deposition is hard to do reproducibly, because growth is far from equilibrium and defects and competing phases build up easily. We used an active-learning loop built on Gaussian process Bayesian optimization to map the growth space of LaVO~3~ efficiently. The objective combined measured bulk and surface lattice properties with impurity-phase information, and adjusting the relative weights let the model locate a region that yields phase-pure films with two-dimensional surfaces, near-ideal lattice parameters, and minimal sub-bandgap absorption. The trained model also exposes competition among defect-formation mechanisms tied to hidden parameters such as supersaturation and surface mobility.
+
+## Related
+
+- Talks: APS Global Physics Summit (March 2026) and ORNL BES Materials Science and Engineering Seminar (March 2026). See [Talks](../../talks/index.qmd).
+
+<!-- Figures: the published figures are © Wiley-VCH, all rights reserved. Do not copy them here. Use an original schematic that you have cleared instead. -->

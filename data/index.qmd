@@ -1,0 +1,12 @@
+---
+title: "Data & Code"
+listing:
+  contents: "*.qmd"
+  sort: "date desc"
+  type: table
+  fields: [date, title, description, categories]
+  date-format: "YYYY"
+  categories: true
+---
+
+Public datasets and code associated with my work. Large datasets live in archival repositories (OLCF Constellation, Zenodo, OSTI) with permanent DOIs; this page links to them.
